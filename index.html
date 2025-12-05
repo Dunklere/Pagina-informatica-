@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>CodePen - A Pen by MR. Piolas</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <header>
+    <h1>Mi Página Informática</h1>
+
+    <button id="theme-toggle">
+        <span id="theme-icon">🌙</span>
+    </button>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li class="submenu">
+            <a href="#">Servicios</a>
+            <ul>
+                <li><a href="#web">Diseño Web</a></li>
+                <li><a href="#soporte">Soporte Técnico</a></li>
+            </ul>
+        </li>
+        <li><a href="#contacto">Contacto</a></li>
+    </ul>
+</nav>
+
+<section id="inicio" class="card">
+    <h2>Bienvenido</h2>
+    <p>Esta es tu página informática.</p>
+</section>
+
+<section id="contacto" class="card">
+    <h2>Formulario de Contacto</h2>
+    <form>
+        <input type="text" placeholder="Tu nombre" required>
+        <input type="email" placeholder="Tu email" required>
+        <textarea placeholder="Tu mensaje"></textarea>
+        <button>Enviar</button>
+    </form>
+</section>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>

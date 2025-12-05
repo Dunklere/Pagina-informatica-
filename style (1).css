@@ -1,0 +1,74 @@
+/* Variables generales */
+:root {
+  --bg: #121212;
+  --card: #1f1f1f;
+  --text: #ffffff;
+  --accent: #4cc9f0;
+  --transition: 0.3s ease;
+}
+
+/* Modo Claro */
+.light-theme {
+  --bg: #ffffff;
+  --card: #f2f2f2;
+  --text: #000000;
+}
+
+/* Transiciones suaves */
+body, header, nav, .card {
+  transition: background var(--transition), color var(--transition);
+}
+
+/* Body */
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+/* Cards */
+.card {
+  background: var(--card);
+  padding: 20px;
+  border-radius: 10px;
+  margin: 20px 0;
+  box-shadow: 0 0 10px #0003;
+}
+
+/* Botón de tema */
+#theme-toggle {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 25px;
+}
+
+/* Animación del icono sol/luna */
+#theme-icon {
+  display: inline-block;
+  transition: transform 0.5s ease, opacity 0.3s ease;
+}
+
+.rotate {
+  transform: rotate(360deg);
+}
+
+/* Menú */
+nav ul {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+
+.submenu ul {
+  display: none;
+  position: absolute;
+  background: var(--card);
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.submenu:hover ul {
+  display: block;
+}
